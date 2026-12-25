@@ -40,18 +40,6 @@ I'm an **AI/ML Engineer at HCLTech** with 2+ years of experience designing and s
 
 ---
 
-### Featured Work
-
-| Project | Stack | Impact |
-| :--- | :--- | :--- |
-| **Multi-Agent Credit Analysis**<br/><sub>17-agent CrewAI workflow for Tier-1 banks</sub> | `CrewAI` `XGBoost` `AWS` `GCP` | Trained risk model on 500K+ loans (**0.91 AUC**); cut manual effort by **90%** at **99.4%** reliability |
-| **Water Intelligence 360**<br/><sub>Azure Databricks lakehouse &amp; AI command center (WaterNSW)</sub> | `Azure` `Databricks` `Genie` `PySpark` | Unified **9** siloed systems into a Bronze→Silver→Gold medallion architecture with dynamic risk scoring |
-| **TestGenie**<br/><sub>AI-native SQL/PySpark test generation framework</sub> | `LangGraph` `RouteLLM` `Sklearn` `Neo4j` | Query failure classifier (**F1: 0.87**) + smart routing cut LLM API costs by **35%** |
-| **OTC 25PB Data Migration**<br/><sub>Cloud migration automation &amp; RAG assistant</sub> | `CrewAI` `RAG` `AWS` `Python` | **99%** data integrity across **25PB**; cut defect triage time by **35%** |
-| **Low-Light Image Enhancement**<br/><sub>U-Net-inspired CNN research at NIT Karnataka</sub> | `PyTorch` `CNN` `U-Net` | **+15%** SSIM/PSNR across 5,000+ images; **89%** accuracy across 12 lighting regimes |
-| **Multi-Agent AI Chatbot**<br/><sub>Full-stack intent-routing conversational system</sub> | `React` `Flask` `LangChain` `MongoDB` | Domain-specific RAG with vector search and persistent session memory |
-
----
 
 ### Tech Stack
 
