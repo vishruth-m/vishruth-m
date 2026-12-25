@@ -1,7 +1,7 @@
 <!-- Header -->
 <h1 align="center">Hi 👋, I'm Vishruth M</h1>
 <h3 align="center">
-  AI-Native Engineer | Multi-Agent LLM &amp; RAG Architect | Cloud &amp; ML Systems
+  Applied AI Engineer | Senior Software engineer | Cloud &amp; ML Systems
 </h3>
 <p align="center">
   <a href="https://github.com/vishruth-m?tab=followers"><img src="https://img.shields.io/github/followers/vishruth-m?label=Followers&color=52796f&style=flat-square" alt="followers"></a>
