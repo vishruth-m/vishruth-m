@@ -4,7 +4,6 @@
   Applied AI Engineer | Senior Software engineer | Cloud &amp; ML Systems
 </h3>
 <p align="center">
- 
   <a href="https://www.linkedin.com/in/vishruth-m-a4b6b1248/"><img src="https://img.shields.io/badge/LinkedIn-vishruth--m-5b7c99?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.credly.com/badges/60bc0d81-13ed-45e4-9662-9b1a0a938a7a/linked_in_profile"><img src="https://img.shields.io/badge/AWS-Triple%20Certified-b07d4f?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Triple Certified"></a>
   <a href="https://vishruth-m.vercel.app"><img src="https://img.shields.io/badge/Portfolio-vishruth--m.vercel.app-39594f?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
@@ -17,7 +16,7 @@
 <h2>About Me</h2>
 <ul>
   <li>🎓 <b>B.Tech IT, NIT Karnataka, Surathkal</b></li>
-  <li>💼 <b>AI/ML Engineer at HCLTech</b> — designing and shipping end-to-end AI/ML applications at enterprise scale</li>
+  <li>💼 <b>Senior Software Engineer at HCLTech</b> — designing and shipping end-to-end AI/ML applications at enterprise scale</li>
   <li>🧠 Day work: multi-agent LLM workflows, RAG pipelines, classical ML risk scoring, governed Databricks lakehouses, and cost-aware model routing</li>
   <li>📄 Published researcher: <b>CLPsych 2024 (ACL Anthology)</b> on hierarchical attention networks with LLMs</li>
   <li>📍 Bengaluru, India</li>
@@ -48,7 +47,7 @@
 
 <h2>Highlights &amp; Certifications</h2>
 <ul>
-  <li><b>Gemini Enterprise Forward Deployed Engineer Bootcamp</b> — Google (<a href="https://www.credly.com/badges/fb4a7f9c-3932-4af0-afa5-76423a59dddc/linked_in_profile">verify on Credly</a>)</li>
+  <li><b>Gemini Enterprise Forward Deployed Engineer </b> — Google (<a href="https://www.credly.com/badges/fb4a7f9c-3932-4af0-afa5-76423a59dddc/linked_in_profile">verify on Credly</a>)</li>
   <li><b>AWS Certified Solutions Architect – Associate</b> (<a href="https://www.credly.com/badges/191533ef-a6a9-4325-803b-07b2532c989a/linked_in_profile">verify on Credly</a>)</li>
   <li><b>AWS Certified Machine Learning Engineer – Associate</b> (<a href="https://www.credly.com/badges/60bc0d81-13ed-45e4-9662-9b1a0a938a7a/linked_in_profile">verify on Credly</a>)</li>
   <li><b>AWS Certified AI Practitioner</b> (<a href="https://www.credly.com/badges/3680f596-c3f4-42a7-993c-1addb2399bf7/linked_in_profile">verify on Credly</a>)</li>
