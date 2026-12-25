@@ -4,7 +4,7 @@
   Applied AI Engineer | Senior Software engineer | Cloud &amp; ML Systems
 </h3>
 <p align="center">
-  <a href="https://github.com/vishruth-m?tab=followers"><img src="https://img.shields.io/github/followers/vishruth-m?label=Followers&color=52796f&style=flat-square" alt="followers"></a>
+ 
   <a href="https://www.linkedin.com/in/vishruth-m-a4b6b1248/"><img src="https://img.shields.io/badge/LinkedIn-vishruth--m-5b7c99?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.credly.com/badges/60bc0d81-13ed-45e4-9662-9b1a0a938a7a/linked_in_profile"><img src="https://img.shields.io/badge/AWS-Triple%20Certified-b07d4f?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Triple Certified"></a>
   <a href="https://vishruth-m.vercel.app"><img src="https://img.shields.io/badge/Portfolio-vishruth--m.vercel.app-39594f?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
