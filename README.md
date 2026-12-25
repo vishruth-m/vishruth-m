@@ -1,7 +1,5 @@
-<!-- Header: waving gradient banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Hi%20👋,%20I'm%20Vishruth%20M&reversal=false&fontAlignY=43&animation=fadeIn&fontColor=ffffff&fontSize=45"/>
-</div>
+<!-- Header -->
+<h1 align="center">Hi 👋, I'm Vishruth M</h1>
 <h3 align="center">
   AI-Native Engineer | Multi-Agent LLM &amp; RAG Architect | Cloud &amp; ML Systems
 </h3>
@@ -25,38 +23,9 @@
   <li>📍 Bengaluru, India</li>
 </ul>
 
-<h2>Featured Work &amp; Projects</h2>
-<table>
-  <tr>
-    <td width="50%">
-      <b>🏦 Multi-Agent Credit Analysis</b><br/>
-      17-agent CrewAI workflow automating credit analysis for Tier-1 banks with an XGBoost risk model (500K+ loans, <b>0.91 AUC</b>). Cut manual effort by <b>90%</b> at <b>99.4%</b> reliability across AWS/GCP.
-    </td>
-    <td width="50%">
-      <b>💧 Water Intelligence 360 (WaterNSW)</b><br/>
-      Governed Azure Databricks lakehouse unifying 9 operational systems into a Bronze → Silver → Gold medallion architecture with a 6-factor risk score and Databricks Genie NL querying.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <b>⚡ TestGenie — AI-Native Test Framework</b><br/>
-      LangGraph pipeline generating SQL/PySpark tests with a Scikit-learn failure classifier (<b>F1: 0.87</b>) feeding RouteLLM (Claude vs. GPT-4) — cutting API costs by <b>35%</b>.
-    </td>
-    <td width="50%">
-      <b>🤖 Multi-Agent Conversational Chatbot</b><br/>
-      Full-stack intent-routing AI system built with React.js, Flask, LangChain, CrewAI, vector-search RAG pipelines, and MongoDB persistent chat memory.
-    </td>
-  </tr>
-</table>
-<p align="center">
-  <a href="https://github.com/vishruth-m/profi">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishruth-m&repo=profi&bg_color=0d1117&title_color=84a98c&text_color=cad2c5&icon_color=84a98c&hide_border=true" alt="Portfolio repo card"/>
-  </a>
-</p>
-
 <h2>Tech Stack</h2>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp&theme=dark" alt="Languages"/>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,c&theme=dark" alt="Languages"/>
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,react,flask&theme=dark" alt="ML and Frameworks"/>
@@ -84,17 +53,7 @@
   <li><b>AWS Certified Machine Learning Engineer – Associate</b> (<a href="https://www.credly.com/badges/60bc0d81-13ed-45e4-9662-9b1a0a938a7a/linked_in_profile">verify on Credly</a>)</li>
   <li><b>AWS Certified AI Practitioner</b> (<a href="https://www.credly.com/badges/3680f596-c3f4-42a7-993c-1addb2399bf7/linked_in_profile">verify on Credly</a>)</li>
   <li><b>ACL Publication (CLPsych 2024):</b> <i>Detecting Suicide Risk Patterns using Hierarchical Attention Networks with LLMs</i> (<a href="https://aclanthology.org/2024.clpsych-1.21">DOI: 2024.clpsych-1.21</a>)</li>
-  <li><b>OTC 25PB Data Migration:</b> 99% integrity &amp; 35% faster defect triage via CrewAI + RAG troubleshooting assistant</li>
 </ul>
-
-<h2>GitHub Analytics</h2>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishruth-m&show_icons=true&locale=en&bg_color=0d1117&title_color=84a98c&text_color=cad2c5&icon_color=84a98c&hide_border=true&count_private=true" alt="GitHub Stats" width="48%"/>
-  <img src="https://streak-stats.demolab.com?user=vishruth-m&theme=dark&background=0d1117&stroke=52796f&ring=84a98c&fire=c08552&currStreakNum=ffffff&sideNums=cad2c5&currStreakLabel=84a98c&sideLabels=84a98c&dates=8a9a8e&hide_border=true" alt="GitHub Streak Stats" width="48%"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=vishruth-m&layout=compact&bg_color=0d1117&title_color=84a98c&text_color=cad2c5&icon_color=84a98c&hide_border=true" alt="Top Languages" width="40%"/>
-</p>
 
 <p align="center">
   <b>Let's connect:</b> <a href="mailto:vishruthm89705@gmail.com">vishruthm89705@gmail.com</a> | <a href="https://www.linkedin.com/in/vishruth-m-a4b6b1248/">LinkedIn</a> | <a href="https://vishruth-m.vercel.app">Portfolio</a>
